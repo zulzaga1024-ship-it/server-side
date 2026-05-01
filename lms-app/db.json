@@ -1,0 +1,87 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Teacher User",
+      "email": "teacher@test.com",
+      "password": "1234",
+      "role": "TEACHER",
+      "active": true
+    },
+    {
+      "id": "2",
+      "name": "Student User",
+      "email": "student@test.com",
+      "password": "1234",
+      "role": "STUDENT",
+      "active": true
+    },
+    {
+      "id": "3",
+      "name": "Admin User",
+      "email": "admin@test.com",
+      "password": "1234",
+      "role": "ADMIN",
+      "active": true
+    },
+    {
+      "id": "DJVyWyxHrow",
+      "name": "A. Zulaa",
+      "email": "Zulzaga1024@gmail.com",
+      "password": "111111111",
+      "role": "STUDENT",
+      "active": true
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "title": "React үндэс",
+      "description": "React component, props, state сурах хичээл",
+      "category": "Frontend",
+      "teacherId": "1"
+    },
+    {
+      "id": "2",
+      "title": "JavaScript",
+      "description": "ES6, array method, function",
+      "category": "Programming",
+      "teacherId": "1"
+    },
+    {
+      "id": "65PYCEmSkSk",
+      "title": "шинжлэх ухаан",
+      "description": "шинжлэх ухаан",
+      "category": "Frontend",
+      "teacherId": "1"
+    },
+    {
+      "id": "lx7uSJbPMrM",
+      "title": "back-end",
+      "description": "Programming",
+      "category": "Frontend",
+      "teacherId": "1"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "1",
+      "courseId": "1",
+      "title": "useState дасгал",
+      "description": "Counter app хийх",
+      "status": "open"
+    }
+  ],
+  "submissions": [],
+  "grades": [
+    {
+      "id": "1",
+      "studentId": "2",
+      "courseId": "1",
+      "score": 95,
+      "feedback": "Сайн хийсэн"
+    }
+  ],
+  "enrollments": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
